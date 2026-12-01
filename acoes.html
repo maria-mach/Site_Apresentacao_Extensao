@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Ações planejadas e entregas realizadas no Projeto de Extensão: Curso de Desenvolvimento Web Full Stack."
+  />
+  <title>Ações | Curso de Desenvolvimento Web Full Stack</title>
+
+  <!-- Fontes Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folha de estilos compartilhada -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- =====================================================================
+       CABEÇALHO E NAVBAR (COMUM A TODAS AS PÁGINAS)
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="navbar" aria-label="Navegação principal">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <ul id="menu-principal" class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="demanda.html">Demanda</a></li>
+          <li><a class="nav-link active" href="acoes.html" aria-current="page">Ações</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ===================================================================
+         SEÇÃO 1: O QUE FOI PLANEJADO
+         Cards organizados detalhando cronograma, módulos previstos e metas.
+         =================================================================== -->
+    <section class="section-block planned-section" aria-labelledby="titulo-planejado">
+      <div class="container">
+        <span class="section-eyebrow">Planejamento</span>
+        <h1 id="titulo-planejado" class="section-title">O que foi Planejado</h1>
+        <p class="section-subtitle">
+          Cronograma previsto, módulos do curso Full Stack e metas iniciais definidas para a
+          condução das aulas no Google Classroom e no repositório de apoio.
+        </p>
+
+        <div class="cards-grid">
+          <article class="plan-card">
+            <span class="plan-step">Módulo 01 • Front-end</span>
+            <h3>Fundamentos de HTML5 Semântico</h3>
+            <p>
+              Estruturação de documentos web, tags semânticas, acessibilidade básica, formulários e
+              boas práticas de organização de arquivos.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 1–2]</span>
+              <span>Meta: 2 aulas + 1 atividade</span>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-step">Módulo 02 • Front-end</span>
+            <h3>Estilização e Responsividade com CSS3</h3>
+            <p>
+              Box Model, Flexbox, CSS Grid, tipografia, variáveis CSS e adaptação de layouts para
+              dispositivos móveis e desktops.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 3–4]</span>
+              <span>Meta: 2 aulas + 2 atividades</span>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-step">Módulo 03 • Interatividade</span>
+            <h3>Lógica e Manipulação do DOM com JavaScript</h3>
+            <p>
+              Variáveis, funções, eventos, validação de formulários no cliente e criação de
+              interfaces interativas modernas.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 5–6]</span>
+              <span>Meta: 3 aulas + 2 atividades</span>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-step">Módulo 04 • Back-end</span>
+            <h3>Desenvolvimento Back-end com PHP</h3>
+            <p>
+              Sintaxe básica do PHP, processamento de formulários (GET/POST), sessões, organização
+              de código e exemplos baseados no repositório <strong>Curso_PHP</strong>.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 7–9]</span>
+              <span>Meta: 4 aulas + 3 atividades</span>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-step">Módulo 05 • Banco de Dados</span>
+            <h3>Modelagem e Integração com MySQL</h3>
+            <p>
+              Criação de tabelas, comandos SQL essenciais e operações CRUD completas integrando PHP
+              (PDO/MySQLi) ao banco de dados MySQL.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 10–11]</span>
+              <span>Meta: 3 aulas + 2 atividades</span>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <span class="plan-step">Módulo 06 • Encerramento</span>
+            <h3>Projeto Integrador Full Stack</h3>
+            <p>
+              Desenvolvimento de uma aplicação web completa reunindo Front-end, Back-end e MySQL,
+              com entrega e avaliação final pelo Google Classroom.
+            </p>
+            <div class="plan-meta">
+              <span>Previsão: [Semana 12]</span>
+              <span>Meta: Entrega Final</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 2: O QUE FOI FEITO
+         Seção visualmente distinta com indicadores de progresso e status.
+         =================================================================== -->
+    <section class="section-block done-section" aria-labelledby="titulo-feito">
+      <div class="container">
+        <div class="done-header-row">
+          <div>
+            <span class="section-eyebrow">Execução e Entregas</span>
+            <h2 id="titulo-feito" class="section-title">O que foi Feito</h2>
+            <p class="section-subtitle">
+              Registro atualizado das aulas publicadas no Google Classroom, materiais
+              disponibilizados no GitHub e atividades já aplicadas aos participantes.
+            </p>
+          </div>
+
+          <!-- Indicador visual de progresso geral (ajuste a porcentagem conforme o avanço real) -->
+          <div class="progress-summary" aria-label="Progresso geral das entregas">
+            <div class="progress-summary-top">
+              <span>Progresso Geral</span>
+              <span>75% concluído</span>
+            </div>
+            <div class="progress-bar-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lista de entregas realizadas com badges de status -->
+        <div class="done-list">
+          <article class="done-item">
+            <div class="done-item-content">
+              <h3>Estruturação da Turma no Google Classroom e Site Informativo</h3>
+              <p>
+                Criação do ambiente virtual de aprendizagem, organização dos tópicos por módulo,
+                publicação do guia de boas-vindas e desenvolvimento do site de apoio do projeto.
+              </p>
+              <span class="done-date">Data de entrega: [DD/MM/AAAA]</span>
+            </div>
+            <span class="status-badge status-badge--done">✓ Concluído</span>
+          </article>
+
+          <article class="done-item">
+            <div class="done-item-content">
+              <h3>Publicação das Aulas e Atividades de HTML5 e CSS3</h3>
+              <p>
+                Disponibilização dos slides, exemplos práticos e listas de exercícios de construção
+                de layouts responsivos no Google Classroom, com correção e feedback aos alunos.
+              </p>
+              <span class="done-date">Data de entrega: [DD/MM/AAAA]</span>
+            </div>
+            <span class="status-badge status-badge--done">✓ Concluído</span>
+          </article>
+
+          <article class="done-item">
+            <div class="done-item-content">
+              <h3>Publicação do Repositório de Apoio (Curso_PHP) no GitHub</h3>
+              <p>
+                Versionamento dos códigos-fonte de apoio, scripts de aula e exercícios de PHP para
+                consulta aberta pelos estudantes em
+                <a
+                  class="inline-link"
+                  href="https://github.com/maria-mach/Curso_PHP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/maria-mach/Curso_PHP
+                </a>.
+              </p>
+              <span class="done-date">Data de entrega: [DD/MM/AAAA]</span>
+            </div>
+            <span class="status-badge status-badge--done">✓ Concluído</span>
+          </article>
+
+          <article class="done-item is-in-progress">
+            <div class="done-item-content">
+              <h3>Aulas de Integração PHP + MySQL e Acompanhamento do Projeto Final</h3>
+              <p>
+                Publicação das atividades práticas de conexão ao banco de dados (CRUD) e mentoria
+                contínua para a conclusão do projeto integrador pelos participantes.
+              </p>
+              <span class="done-date">Atualização prevista: [DD/MM/AAAA]</span>
+            </div>
+            <span class="status-badge status-badge--progress">● Em andamento</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé compartilhado -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Projeto de Extensão — Curso de Desenvolvimento Web Full Stack.</p>
+      <p>
+        Material de apoio:
+        <a href="https://github.com/maria-mach/Curso_PHP" target="_blank" rel="noopener noreferrer">
+          github.com/maria-mach/Curso_PHP
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

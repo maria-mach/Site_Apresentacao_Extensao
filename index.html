@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Site de apresentação do Projeto de Extensão: Curso Completo de Desenvolvimento Web Full Stack (HTML, CSS, JavaScript, PHP e MySQL)."
+  />
+  <title>Home | Curso de Desenvolvimento Web Full Stack</title>
+
+  <!-- Fontes Google Fonts (Plus Jakarta Sans para títulos e Inter para texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folha de estilos compartilhada -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Link de acessibilidade para navegação via teclado -->
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- =====================================================================
+       CABEÇALHO E NAVBAR (COMUM A TODAS AS PÁGINAS)
+       Posicionada alinhada do centro para a direita no topo da página.
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="navbar" aria-label="Navegação principal">
+        <!-- Botão de menu para telas menores (mobile) -->
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Links obrigatórios da Navbar -->
+        <ul id="menu-principal" class="nav-links">
+          <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="demanda.html">Demanda</a></li>
+          <li><a class="nav-link" href="acoes.html">Ações</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ===================================================================
+         BLOCO 1: SEÇÃO DE FOTO
+         Container destacado no topo reservado para a imagem/banner principal.
+         =================================================================== -->
+    <section class="hero-photo-section" aria-label="Foto principal do projeto">
+      <div class="container">
+        <div class="photo-banner">
+          <!--
+            INSTRUÇÃO PARA INSERIR A FOTO FINAL:
+            Substitua a div .photo-placeholder-content abaixo pela tag <img>:
+            <img src="assets/banner-projeto.jpg" alt="Turma ou identidade visual do Curso de Desenvolvimento Web Full Stack" />
+          -->
+          <div class="photo-placeholder-content">
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <strong>Espaço reservado para a Foto / Banner Principal do Projeto</strong>
+            <p>
+              Proporção recomendada: 16:7 (ex.: 1600 × 700 px). Insira uma foto da equipe,
+              dos encontros ou a arte de capa do curso.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BLOCO 2: SEÇÃO NOME DO PROJETO
+         Título principal, subtítulo e integrantes do projeto de extensão.
+         =================================================================== -->
+    <section class="project-title-section" aria-labelledby="titulo-projeto">
+      <div class="container">
+        <div class="project-header-card">
+          <span class="section-eyebrow">Projeto de Extensão Universitária</span>
+          <h1 id="titulo-projeto" class="project-main-title">
+            Curso de Desenvolvimento Web Full Stack
+          </h1>
+          <p class="project-tagline">
+            Formação prática e acessível em desenvolvimento web — do Front-end ao Back-end —
+            com HTML5, CSS3, JavaScript, PHP e MySQL, mediada pelo Google Classroom e apoiada por
+            materiais abertos no GitHub.
+          </p>
+
+          <!-- Lista de integrantes / equipe (edite os nomes abaixo conforme necessário) -->
+          <div class="team-block">
+            <span class="team-label">Equipe &amp; Integrantes:</span>
+            <ul class="team-list">
+              <li class="team-chip">[Nome do Integrante 1]</li>
+              <li class="team-chip">[Nome do Integrante 2]</li>
+              <li class="team-chip">[Nome do Integrante 3]</li>
+              <li class="team-chip">Orientação: [Nome do(a) Professor(a) Orientador(a)]</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BLOCO 3: SEÇÃO SOBRE
+         Objetivo do curso Full Stack, dinâmica no Google Classroom e GitHub.
+         =================================================================== -->
+    <section class="section-block" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <span class="section-eyebrow">Sobre o Projeto</span>
+        <h2 id="titulo-sobre" class="section-title">
+          Capacitação completa para construir aplicações web do zero
+        </h2>
+        <p class="section-subtitle">
+          Conheça o propósito do curso, a metodologia adotada no Google Classroom e o repositório
+          aberto com todo o material de apoio.
+        </p>
+
+        <div class="about-grid">
+          <!-- Coluna principal: explicação do curso e dinâmica -->
+          <div class="about-text-card">
+            <p>
+              Este projeto de extensão tem como objetivo oferecer um <strong>curso completo de
+              Desenvolvimento Web Full Stack</strong>, conduzindo os participantes desde os
+              fundamentos de estruturação e estilização de páginas até a criação de sistemas
+              dinâmicos integrados a banco de dados.
+            </p>
+            <p>
+              Toda a trilha de aprendizagem é organizada no <strong>Google Classroom</strong>, onde
+              disponibilizamos videoaulas, roteiros de estudo, listas de exercícios práticos e
+              devolutivas personalizadas. Este site atua como portal informativo de apoio,
+              reunindo a apresentação do projeto, a demanda identificada e o registro transparente
+              das ações planejadas e executadas.
+            </p>
+            <p>
+              Para reforçar a prática de código, os exemplos trabalhados em aula, apostilas e
+              projetos de referência ficam versionados e abertos à consulta no GitHub.
+            </p>
+
+            <!-- Tecnologias trabalhadas no curso -->
+            <div class="stack-tags" aria-label="Tecnologias abordadas no curso">
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">PHP</span>
+              <span class="stack-tag">MySQL</span>
+              <span class="stack-tag">Google Classroom</span>
+            </div>
+          </div>
+
+          <!-- Coluna lateral: card de acesso ao material de apoio no GitHub -->
+          <aside class="about-side-card" aria-label="Material de apoio do curso">
+            <h3 class="resource-card-title">Material de Apoio no GitHub</h3>
+            <p class="resource-card-desc">
+              Acesse os códigos-fonte, exercícios resolvidos, exemplos em PHP/MySQL e documentos de
+              referência utilizados ao longo do curso.
+            </p>
+            <div class="resource-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/maria-mach/Curso_PHP"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Acessar Repositório Curso_PHP
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a class="btn btn-outline" href="acoes.html">
+                Ver Cronograma e Entregas
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BLOCO 4: SEÇÃO MAIS INFORMAÇÕES
+         Informações complementares, links úteis e dados institucionais.
+         =================================================================== -->
+    <section class="section-block more-info-section" aria-labelledby="titulo-mais-info">
+      <div class="container">
+        <span class="section-eyebrow">Mais Informações</span>
+        <h2 id="titulo-mais-info" class="section-title">
+          Links úteis e detalhes complementares
+        </h2>
+        <p class="section-subtitle">
+          Espaço reservado para dados institucionais, canais de contato e links rápidos para os
+          estudantes e avaliadores.
+        </p>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Ambiente de Aulas</h3>
+            <p>
+              As aulas, atividades e avisos são publicados semanalmente na turma oficial do Google
+              Classroom.
+            </p>
+            <ul class="info-links-list">
+              <li>
+                <!-- Substitua '#' pelo link da turma no Google Classroom -->
+                <a href="#">Acessar Google Classroom (inserir link)</a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/maria-mach/Curso_PHP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Repositório GitHub (Curso_PHP)
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Dados Acadêmicos</h3>
+            <p>
+              <strong>Instituição:</strong> [Nome da Universidade / Faculdade]<br />
+              <strong>Curso / Departamento:</strong> [Nome do Curso]<br />
+              <strong>Período / Edição:</strong> [Semestre / Ano]
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Contato &amp; Dúvidas</h3>
+            <p>
+              Para informações sobre inscrições, certificados ou parcerias, entre em contato pelos
+              canais abaixo:
+            </p>
+            <ul class="info-links-list">
+              <li><a href="mailto:contato@exemplo.edu.br">contato@exemplo.edu.br (placeholder)</a></li>
+              <li><a href="demanda.html">Entenda a demanda do projeto</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé compartilhado -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Projeto de Extensão — Curso de Desenvolvimento Web Full Stack.</p>
+      <p>
+        Material de apoio:
+        <a href="https://github.com/maria-mach/Curso_PHP" target="_blank" rel="noopener noreferrer">
+          github.com/maria-mach/Curso_PHP
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Demanda, vídeo de apresentação e síntese do problema que motivou o Curso de Desenvolvimento Web Full Stack."
+  />
+  <title>Demanda | Curso de Desenvolvimento Web Full Stack</title>
+
+  <!-- Fontes Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folha de estilos compartilhada -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- =====================================================================
+       CABEÇALHO E NAVBAR (COMUM A TODAS AS PÁGINAS)
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="navbar" aria-label="Navegação principal">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <ul id="menu-principal" class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="demanda.html" aria-current="page">Demanda</a></li>
+          <li><a class="nav-link" href="acoes.html">Ações</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ===================================================================
+         SEÇÃO 1: SEÇÃO INICIAL (EM BRANCO / PLACEHOLDER)
+         Estrutura vazia com altura mínima definida para preenchimento futuro.
+         =================================================================== -->
+    <section class="blank-placeholder-section" aria-label="Seção reservada para elaboração futura">
+      <div class="container">
+        <div class="blank-canvas">
+          <!-- Seção reservada para elaboração futura -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 2: SEÇÃO DE VÍDEO
+         Container centralizado e responsivo na proporção 16:9.
+         =================================================================== -->
+    <section class="section-block video-section" aria-labelledby="titulo-video">
+      <div class="container">
+        <span class="section-eyebrow">Apresentação em Vídeo</span>
+        <h1 id="titulo-video" class="section-title">Vídeo de Apresentação da Demanda</h1>
+        <p class="section-subtitle">
+          Assista à apresentação geral sobre o contexto, os desafios identificados e a proposta do
+          nosso curso de Desenvolvimento Web Full Stack.
+        </p>
+
+        <div class="video-wrapper">
+          <!--
+            OPÇÃO A — INCORPORAR VÍDEO DO YOUTUBE (descomente e substitua SEU_VIDEO_ID):
+            <iframe
+              src="https://www.youtube.com/embed/SEU_VIDEO_ID"
+              title="Vídeo de apresentação do projeto de extensão"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+
+            OPÇÃO B — ARQUIVO DE VÍDEO LOCAL (descomente e ajuste o caminho do arquivo):
+            <video controls poster="assets/capa-video.jpg">
+              <source src="assets/apresentacao-demanda.mp4" type="video/mp4" />
+              Seu navegador não suporta a reprodução de vídeo HTML5.
+            </video>
+          -->
+
+          <!-- Placeholder visual (remova este bloco quando inserir o <iframe> ou <video> acima) -->
+          <div class="video-placeholder">
+            <div class="play-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+            </div>
+            <strong>Espaço para Vídeo de Apresentação (16:9)</strong>
+            <p>
+              Container centralizado e responsivo pronto para receber um embed do YouTube
+              (<code>&lt;iframe&gt;</code>) ou um arquivo local (<code>&lt;video&gt;</code>).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 3: SÍNTESE DA DEMANDA
+         Resumo estruturado do problema/necessidade que motivou a criação do curso.
+         =================================================================== -->
+    <section class="section-block" aria-labelledby="titulo-sintese">
+      <div class="container">
+        <span class="section-eyebrow">Síntese da Demanda</span>
+        <h2 id="titulo-sintese" class="section-title">
+          O problema identificado e a motivação do curso
+        </h2>
+        <p class="section-subtitle">
+          Entenda qual necessidade da comunidade acadêmica e externa originou esta iniciativa de
+          extensão.
+        </p>
+
+        <article class="synthesis-card">
+          <p class="synthesis-lead">
+            <strong>Resumo da necessidade:</strong> [Substitua ou adapte este parágrafo com o
+            diagnóstico específico da sua instituição ou comunidade.] Apesar da alta demanda por
+            profissionais e estudantes capazes de desenvolver soluções para a web, muitos
+            iniciantes enfrentam dificuldades para conectar os conceitos isolados de Front-end e
+            Back-end em uma formação estruturada, gratuita e orientada à prática.
+          </p>
+
+          <p>
+            Cursos dispersos na internet frequentemente abordam apenas fragmentos da construção de
+            um site ou deixam lacunas na integração entre interface, lógica de programação e banco
+            de dados. A partir dessa percepção, estruturamos uma trilha progressiva contemplando
+            <strong>HTML5, CSS3, JavaScript, PHP e MySQL</strong>, acompanhada de perto por meio
+            do <strong>Google Classroom</strong> e documentada no repositório aberto
+            <strong>Curso_PHP</strong>.
+          </p>
+
+          <p>
+            [Espaço adicional para incluir dados de levantamento inicial, relatos da comunidade ou
+            resultados de formulário diagnóstico aplicado antes do início das aulas.]
+          </p>
+
+          <!-- Pilares da demanda em 3 blocos organizados -->
+          <div class="synthesis-pillars">
+            <div class="pillar-item">
+              <h3>Problema Central</h3>
+              <p>
+                Falta de uma trilha guiada e acessível que integre Front-end, Back-end e banco de
+                dados com acompanhamento contínuo das atividades.
+              </p>
+            </div>
+
+            <div class="pillar-item">
+              <h3>Público-Alvo</h3>
+              <p>
+                Estudantes, iniciantes em programação e membros da comunidade interessados em
+                aprender desenvolvimento web Full Stack na prática.
+              </p>
+            </div>
+
+            <div class="pillar-item">
+              <h3>Solução Proposta</h3>
+              <p>
+                Oferta gratuita do curso via Google Classroom, combinando aulas estruturadas,
+                exercícios práticos e código aberto de referência no GitHub.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé compartilhado -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Projeto de Extensão — Curso de Desenvolvimento Web Full Stack.</p>
+      <p>
+        Material de apoio:
+        <a href="https://github.com/maria-mach/Curso_PHP" target="_blank" rel="noopener noreferrer">
+          github.com/maria-mach/Curso_PHP
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
