@@ -19,7 +19,7 @@
 
   <!-- Folha de estilos compartilhada -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -55,14 +55,46 @@
 
   <main id="conteudo-principal">
     <!-- ===================================================================
-         SEÇÃO 1: SEÇÃO INICIAL (EM BRANCO / PLACEHOLDER)
-         Estrutura vazia com altura mínima definida para preenchimento futuro.
+         SEÇÃO 1: DEMANDANTE (EM CIMA DO VÍDEO)
+         Apresenta a Professora Márcia e a adaptação do escopo do projeto.
          =================================================================== -->
-    <section class="blank-placeholder-section" aria-label="Seção reservada para elaboração futura">
+    <section class="section-block demandante-section" aria-labelledby="titulo-demandante">
       <div class="container">
-        <div class="blank-canvas">
-          <!-- Seção reservada para elaboração futura -->
-        </div>
+        <span class="section-eyebrow">Demandante</span>
+        <h1 id="titulo-demandante" class="section-title">Professora Márcia</h1>
+        <p class="section-subtitle">
+          Docente engajada no incentivo e apoio a garotas na área de programação e computação,
+          promovendo oportunidades para ampliar a presença feminina na tecnologia.
+        </p>
+
+        <article class="demandante-card">
+          <p>
+            A demanda deste projeto de extensão nasceu em parceria com a
+            <strong>Professora Márcia</strong>, que acompanha e incentiva meninas interessadas em
+            ingressar e crescer na área de computação — um setor em que mulheres ainda são minoria.
+          </p>
+
+          <div class="demandante-evolution">
+            <div class="evolution-step">
+              <span class="evolution-tag">Proposta Inicial</span>
+              <h3>Apoio para Competições de Programação</h3>
+              <p>
+                A ideia original era preparar e auxiliar as garotas para participarem de
+                competições de programação, fortalecendo a lógica e a resolução de problemas.
+              </p>
+            </div>
+
+            <div class="evolution-step is-highlight">
+              <span class="evolution-tag">Adaptação pelo Prazo</span>
+              <h3>Programação para Sites (Desenvolvimento Web)</h3>
+              <p>
+                Devido ao prazo curto para execução, adaptamos o projeto para introduzir e
+                complementar os estudos das meninas em <strong>programação para sites</strong>,
+                oferecendo uma base prática, acessível e aplicável desde as primeiras aulas.
+              </p>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -73,10 +105,10 @@
     <section class="section-block video-section" aria-labelledby="titulo-video">
       <div class="container">
         <span class="section-eyebrow">Apresentação em Vídeo</span>
-        <h1 id="titulo-video" class="section-title">Vídeo de Apresentação da Demanda</h1>
+        <h2 id="titulo-video" class="section-title">Vídeo de Apresentação da Demanda</h2>
         <p class="section-subtitle">
-          Assista à apresentação geral sobre o contexto, os desafios identificados e a proposta do
-          nosso curso de Desenvolvimento Web Full Stack.
+          Assista à apresentação sobre a demanda trazida pela Professora Márcia e o propósito de
+          apoiar mulheres e garotas nos estudos de programação web.
         </p>
 
         <div class="video-wrapper">
@@ -110,25 +142,29 @@
 
         <article class="synthesis-card">
           <p class="synthesis-lead">
-            <strong>Resumo da necessidade:</strong> [Substitua ou adapte este parágrafo com o
-            diagnóstico específico da sua instituição ou comunidade.] Apesar da alta demanda por
-            profissionais e estudantes capazes de desenvolver soluções para a web, muitos
-            iniciantes enfrentam dificuldades para conectar os conceitos isolados de Front-end e
-            Back-end em uma formação estruturada, gratuita e orientada à prática.
+            <strong>Resumo da necessidade:</strong> Mulheres ainda representam minoria na área de
+            tecnologia e computação. Diante desse cenário, este projeto busca criar um espaço
+            acolhedor e estruturado para que meninas e mulheres possam dar os primeiros passos na
+            programação ou complementar seus estudos em desenvolvimento web.
           </p>
 
           <p>
-            Cursos dispersos na internet frequentemente abordam apenas fragmentos da construção de
-            um site ou deixam lacunas na integração entre interface, lógica de programação e banco
-            de dados. A partir dessa percepção, estruturamos uma trilha progressiva contemplando
-            <strong>HTML5, CSS3, JavaScript, PHP e MySQL</strong>, acompanhada de perto por meio
-            do <strong>Google Classroom</strong> e documentada no repositório aberto
-            <strong>Curso_PHP</strong>.
+            Como o prazo era curto para preparar uma trilha completa voltada a competições de
+            programação, redirecionamos a iniciativa junto à <strong>Professora Márcia</strong> para
+            a construção de sites e aplicações web. Assim, estruturamos uma formação introdutória
+            progressiva — detalhada no site de apoio
+            <a class="inline-link" href="https://maria-mach.github.io/Curso_PHP/" target="_blank" rel="noopener noreferrer">Curso_PHP</a>
+            (planejada em 40 horas distribuídas em 8 semanas) — guiada por três pilares:
+            <strong>aprendizado contínuo</strong>, <strong>prática orientada</strong> e
+            <strong>visão completa</strong> de como páginas, lógica, banco de dados e servidores se
+            conectam.
           </p>
 
           <p>
-            [Espaço adicional para incluir dados de levantamento inicial, relatos da comunidade ou
-            resultados de formulário diagnóstico aplicado antes do início das aulas.]
+            Com a organização das aulas e atividades no <strong>Google Classroom</strong> e os
+            materiais abertos de consulta no site de apoio, cada participante pode acompanhar o
+            conteúdo no seu ritmo, revisar conceitos de HTML, CSS, JavaScript, Git/GitHub, PHP e
+            MySQL e ganhar confiança para continuar evoluindo na área de computação.
           </p>
 
           <!-- Pilares da demanda em 3 blocos organizados -->
@@ -136,24 +172,25 @@
             <div class="pillar-item">
               <h3>Problema Central</h3>
               <p>
-                Falta de uma trilha guiada e acessível que integre Front-end, Back-end e banco de
-                dados com acompanhamento contínuo das atividades.
+                A sub-representação feminina na computação e a falta de trilhas práticas, gratuitas
+                e acolhedoras para iniciar ou complementar os estudos em programação.
               </p>
             </div>
 
             <div class="pillar-item">
               <h3>Público-Alvo</h3>
               <p>
-                Estudantes, iniciantes em programação e membros da comunidade interessados em
-                aprender desenvolvimento web Full Stack na prática.
+                Meninas e mulheres apoiadas pela iniciativa da Professora Márcia que desejam
+                aprender programação para sites ou reforçar seus conhecimentos na área.
               </p>
             </div>
 
             <div class="pillar-item">
               <h3>Solução Proposta</h3>
               <p>
-                Oferta gratuita do curso via Google Classroom, combinando aulas estruturadas,
-                exercícios práticos e código aberto de referência no GitHub.
+                Curso prático via Google Classroom integrado ao site de apoio
+                <a class="inline-link" href="https://maria-mach.github.io/Curso_PHP/" target="_blank" rel="noopener noreferrer">Curso_PHP</a>,
+                com foco em desenvolvimento web acessível e progressivo.
               </p>
             </div>
           </div>
