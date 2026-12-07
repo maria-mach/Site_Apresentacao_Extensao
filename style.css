@@ -1147,3 +1147,48 @@ h1, h2, h3, h4 {
   .js .reveal { opacity: 1; transform: none; transition: none; }
   * { animation: none !important; }
 }
+/* ==========================================================================
+   11. COMPACTAÇÃO VERTICAL
+   ========================================================================== */
+:root { --section-gap: 2.75rem; }
+
+.hero-photo-section { padding-top: 1.5rem; padding-bottom: 1rem; }
+.photo-banner { aspect-ratio: 16 / 6; min-height: 200px; max-height: 340px; }
+.project-title-section { padding-top: 0.5rem; padding-bottom: 1.5rem; }
+.project-header-card { padding: 1.75rem; }
+.project-tagline { margin-bottom: 1.1rem; }
+.team-block { padding-top: 1rem; gap: 0.75rem; }
+
+/* Equipe em uma única linha no desktop */
+.team-grid { grid-template-columns: repeat(6, 1fr); gap: 0.75rem; }
+.team-card { padding: 0.9rem 0.5rem; gap: 0.15rem; }
+.team-photo { width: 110px; height: 110px; margin-bottom: 0.35rem; }
+.team-initials { font-size: 2rem; }
+.team-card strong { font-size: 0.85rem; }
+.team-card small { font-size: 0.72rem; }
+.team-advisor { font-size: 0.92rem; }
+
+.section-title { margin-bottom: 0.5rem; }
+.about-grid, .info-grid, .cards-grid { margin-top: 1.25rem; gap: 1rem; }
+.about-text-card, .about-side-card, .info-card, .plan-card, .extra-card { padding: 1.25rem; }
+.synthesis-card { padding: 1.75rem; margin-top: 1rem; }
+.synthesis-pillars { margin-top: 1.25rem; padding-top: 1.25rem; }
+.blank-placeholder-section { padding-block: 1.5rem; }
+.blank-canvas { min-height: 140px; }
+.page-intro { padding-top: 2rem; padding-bottom: 1rem; }
+.done-header-row { margin-bottom: 1.25rem; }
+.done-list { gap: 0.75rem; }
+.done-item { padding: 1rem 1.25rem; }
+.filter-bar { margin-top: 1rem; }
+.cert-card { margin-top: 1.5rem; padding: 1.25rem; }
+.video-section .section-subtitle { margin-bottom: 1.25rem; }
+.video-wrapper { max-width: 760px; }
+
+@media (max-width: 960px) {
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 560px) {
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-photo { width: 96px; height: 96px; }
+}
+.video-fallback { margin-top: 0.75rem; font-size: 0.9rem; color: var(--color-text-muted); }

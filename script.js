@@ -76,6 +76,11 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     };
 
+    // Rede de segurança: nada fica invisível caso a animação não dispare
+    setTimeout(() => {
+      document.querySelectorAll('.reveal:not(.is-visible)').forEach(animateIn);
+    }, 2500);
+
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
