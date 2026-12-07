@@ -45,3 +45,60 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+/* ==========================================================================
+   DINAMISMO: animações ao rolar, contadores, barras e filtros
+   ========================================================================== */
+(() => {
+  document.documentElement.classList.add('js');
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Elementos que entram com animação ao rolar
+    const auto = '.section-block, .project-header-card, .team-card, .info-card, .plan-card, .extra-card, .pillar-item, .synthesis-card, .video-wrapper, .about-text-card, .about-side-card';
+    document.querySelectorAll(auto).forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = `${(i % 4) * 80}ms`;
+    });
+
+    const animateIn = (el) => {
+      el.classList.add('is-visible');
+      el.querySelectorAll('.progress-bar-fill').forEach((bar) => {
+        bar.style.width = `${bar.dataset.width || 0}%`;
+      });
+      el.querySelectorAll('.count-up').forEach((c) => {
+        const target = Number(c.dataset.target || 0);
+        let n = 0;
+        const step = setInterval(() => {
+          n += 1;
+          c.textContent = n;
+          if (n >= target) clearInterval(step);
+        }, 450);
+      });
+    };
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { animateIn(e.target); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+      document.querySelectorAll('.progress-summary').forEach((el) => io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(animateIn);
+    }
+
+    // Filtro dos módulos (página Ações)
+    const buttons = document.querySelectorAll('.filter-btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('.plan-card[data-status]').forEach((card) => {
+          card.classList.toggle('is-hidden', f !== 'all' && card.dataset.status !== f);
+        });
+      });
+    });
+  });
+})();
