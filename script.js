@@ -56,10 +56,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const getTheme = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
 
+  const readSavedTheme = () => {
+    try {
+      const saved = localStorage.getItem(KEY) || localStorage.getItem('curso_php_theme');
+      if (saved === 'dark' || saved === 'light') return saved;
+    } catch (e) { /* sem armazenamento */ }
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  };
+
   const applyTheme = (theme, save) => {
     document.documentElement.setAttribute('data-theme', theme);
     if (save) {
-      try { localStorage.setItem(KEY, theme); } catch (e) { /* sem armazenamento */ }
+      try {
+        localStorage.setItem(KEY, theme);
+        localStorage.setItem('curso_php_theme', theme);
+      } catch (e) { /* sem armazenamento */ }
     }
     const btn = document.getElementById('theme-toggle-btn');
     if (btn) {
@@ -81,7 +92,13 @@ document.addEventListener('DOMContentLoaded', () => {
       applyTheme(getTheme() === 'dark' ? 'light' : 'dark', true);
     });
     navbar.appendChild(btn);
-    applyTheme(getTheme(), false);
+    applyTheme(readSavedTheme(), false);
+  });
+
+  // Mantém o tema sincronizado ao usar Voltar/Avançar do navegador (bfcache) ou outra aba
+  window.addEventListener('pageshow', () => applyTheme(readSavedTheme(), false));
+  window.addEventListener('storage', (e) => {
+    if (e.key === KEY || e.key === 'curso_php_theme') applyTheme(readSavedTheme(), false);
   });
 })();
 
