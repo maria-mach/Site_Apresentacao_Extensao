@@ -31,9 +31,12 @@
 
   --color-warning: #b45309;
   --color-warning-soft: #fef3c7;
+  --color-warning-border: #fde68a;
 
   --color-border: #e2e8f0;
   --color-border-strong: #cbd5e1;
+  --color-header-bg: rgba(255, 255, 255, 0.92);
+  --color-banner-bg: linear-gradient(135deg, #e2e8f0 0%, #eff6ff 55%, #dbeafe 100%);
 
   /* Tipografia */
   --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -193,7 +196,7 @@ h1, h2, h3, h4 {
   top: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: var(--color-header-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -886,7 +889,7 @@ h1, h2, h3, h4 {
 .status-badge--progress {
   color: var(--color-warning);
   background-color: var(--color-warning-soft);
-  border: 1px solid #fde68a;
+  border: 1px solid var(--color-warning-border);
 }
 
 /* --------------------------------------------------------------------------
@@ -1105,7 +1108,7 @@ h1, h2, h3, h4 {
 .filter-btn.is-active { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
 .plan-card.is-hidden { display: none; }
 .plan-card.is-extra { border-top-color: var(--color-warning); }
-.status-badge--extra { color: var(--color-warning); background: var(--color-warning-soft); border: 1px solid #fde68a; }
+.status-badge--extra { color: var(--color-warning); background: var(--color-warning-soft); border: 1px solid var(--color-warning-border); }
 .plan-meta .status-badge { font-size: 0.75rem; padding: 0.25rem 0.65rem; }
 
 /* Conteúdo adicional e certificação */
@@ -1364,4 +1367,130 @@ h1, h2, h3, h4 {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1.25rem;
+}
+
+/* ==========================================================================
+   15. MODO ESCURO E DESTAQUES DO CURSO PRÓPRIO
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-bg: #0b1120;
+  --color-surface: #111827;
+  --color-surface-alt: #1e293b;
+  --color-surface-done: #0f291e;
+
+  --color-text: #f1f5f9;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+
+  --color-primary: #60a5fa;
+  --color-primary-hover: #3b82f6;
+  --color-primary-soft: rgba(59, 130, 246, 0.16);
+  --color-primary-border: rgba(96, 165, 250, 0.35);
+
+  --color-success: #4ade80;
+  --color-success-soft: rgba(34, 197, 94, 0.16);
+  --color-success-border: rgba(74, 222, 128, 0.35);
+
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(245, 158, 11, 0.16);
+  --color-warning-border: rgba(251, 191, 36, 0.35);
+
+  --color-border: #1e293b;
+  --color-border-strong: #334155;
+  --color-header-bg: rgba(11, 17, 32, 0.92);
+  --color-banner-bg: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] .btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+[data-theme="dark"] .btn-primary:hover {
+  background-color: #1d4ed8;
+}
+[data-theme="dark"] .site-footer {
+  background-color: #020617;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Botão de alternância claro/escuro na navbar */
+.navbar {
+  gap: 0.75rem;
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 42px;
+  min-height: 40px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+.theme-toggle:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+}
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Grade de destaques do curso próprio no site Curso_PHP */
+.course-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.course-feature-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+.course-feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-primary-border);
+}
+.course-feature-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+.course-feature-card p {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 900px) {
+  .course-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .course-features-grid {
+    grid-template-columns: 1fr;
+  }
+  .theme-toggle span {
+    display: none;
+  }
 }

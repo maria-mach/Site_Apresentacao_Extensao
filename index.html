@@ -19,7 +19,8 @@
 
   <!-- Folha de estilos compartilhada -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <script>(function(){try{var t=localStorage.getItem('site_apresentacao_theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}}());</script>
+  <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
   <!-- Link de acessibilidade para navegação via teclado -->
@@ -144,9 +145,10 @@
               projeto, a demanda e o registro das ações.
             </p>
             <p>
-              Como apoio complementar, todo o roteiro de estudos (40 horas em 8 semanas) e os
-              exemplos práticos estão disponíveis para consulta aberta no site do
-              <strong>Curso_PHP</strong>.
+              Além da turma no Classroom, construímos um <strong>curso próprio interativo no site
+              Curso_PHP</strong> (40 horas em 8 semanas), 100% estático e gratuito, com modo escuro,
+              conteúdo aprofundado, playgrounds ao vivo, simulações de back-end, minijogos, quizzes e
+              acompanhamento de progresso salvo no navegador do estudante.
             </p>
 
             <!-- Tecnologias trabalhadas no curso -->
@@ -160,12 +162,12 @@
             </div>
           </div>
 
-          <!-- Coluna lateral: card de acesso ao material de apoio no GitHub -->
-          <aside class="about-side-card" aria-label="Material de apoio do curso">
-            <h3 class="resource-card-title">Site do Material de Apoio</h3>
+          <!-- Coluna lateral: card de acesso ao curso próprio interativo -->
+          <aside class="about-side-card" aria-label="Curso próprio interativo do projeto">
+            <h3 class="resource-card-title">Curso Próprio Interativo (Curso_PHP)</h3>
             <p class="resource-card-desc">
-              Acesse os códigos-fonte, exercícios resolvidos, exemplos em PHP/MySQL e documentos de
-              referência utilizados ao longo do curso.
+              Acesse as 8 semanas completas com exemplos comentados, playgrounds de HTML/CSS/JS,
+              simulações de PHP/MySQL/API REST, minijogos, quizzes e Desafio Geral.
             </p>
             <div class="resource-actions">
               <a
@@ -174,7 +176,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Acessar Site do Material de Apoio
+                Acessar Curso Próprio no Site
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                   <polyline points="15 3 21 3 21 9"></polyline>
@@ -186,6 +188,34 @@
               </a>
             </div>
           </aside>
+        </div>
+
+        <!-- Destaques das atividades e melhorias do curso próprio no site -->
+        <div class="course-features-grid" aria-label="Recursos e melhorias do curso próprio">
+          <article class="course-feature-card">
+            <h3>8 Semanas Aprofundadas</h3>
+            <p>Conteúdo revisado com exemplos comentados de Flexbox/Grid, DevTools, branches Git, XSS, PDO/SQL Injection, CSRF, REST e CORS.</p>
+          </article>
+          <article class="course-feature-card">
+            <h3>Playgrounds ao Vivo</h3>
+            <p>Simulador interativo do Box Model (padding, border, margin e border-box) e mini editor HTML/CSS/JS com pré-visualização em iframe sandbox.</p>
+          </article>
+          <article class="course-feature-card">
+            <h3>Simulações de Back-end</h3>
+            <p>Animações passo a passo mostrando o servidor PHP, envio GET vs POST, ciclo PDO/PRG, login seguro e respostas JSON de API REST.</p>
+          </article>
+          <article class="course-feature-card">
+            <h3>Minijogos por Semana</h3>
+            <p>Atividades práticas para fixação: associação de tags/seletores, previsão de saída no console e PHP, fluxo Git, GET/POST, CRUD e "Seguro ou vulnerável?".</p>
+          </article>
+          <article class="course-feature-card">
+            <h3>Quizzes e Desafio Geral</h3>
+            <p>Quizzes com 5 formatos, perguntas embaralhadas, feedback imediato e um Desafio Geral na página inicial sorteando questões de todo o curso.</p>
+          </article>
+          <article class="course-feature-card">
+            <h3>Modo Escuro e Progresso</h3>
+            <p>Alternância claro/escuro acessível, botão Copiar em todos os códigos, barra de leitura e checklist de semanas concluídas salvo no navegador.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -267,6 +297,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
