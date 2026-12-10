@@ -19,7 +19,7 @@
 
   <!-- Folha de estilos compartilhada -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -99,7 +99,41 @@
     </section>
 
     <!-- ===================================================================
-         SEÇÃO 2: SEÇÃO DE VÍDEO
+         SEÇÃO 2: RESERVA PARA ÁUDIO (ACIMA DO VÍDEO)
+         Seção vazia estruturada com espaço reservado para inserção futura de áudio.
+         =================================================================== -->
+    <section class="section-block audio-placeholder-section" aria-labelledby="titulo-audio">
+      <div class="container">
+        <span class="section-eyebrow">Áudio</span>
+        <h2 id="titulo-audio" class="section-title">Espaço Reservado para Áudio</h2>
+
+        <div class="audio-placeholder-box" role="region" aria-label="Espaço reservado para arquivo de áudio">
+          <!--
+            INSTRUÇÃO PARA INSERIR O ÁUDIO FINAL:
+            Substitua o bloco .audio-placeholder-content abaixo pela tag <audio>:
+            <audio controls class="audio-player">
+              <source src="assets/audio-demanda.mp3" type="audio/mpeg" />
+              Seu navegador não suporta a reprodução de áudio.
+            </audio>
+          -->
+          <div class="audio-placeholder-content">
+            <span class="audio-placeholder-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+                <line x1="8" y1="23" x2="16" y2="23"></line>
+              </svg>
+            </span>
+            <strong>Reserva para áudio</strong>
+            <p>Seção reservada para inserção futura do áudio de apresentação da demanda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 3: SEÇÃO DE VÍDEO
          Container centralizado e responsivo na proporção 16:9.
          =================================================================== -->
     <section class="section-block video-section" aria-labelledby="titulo-video">
