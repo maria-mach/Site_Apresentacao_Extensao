@@ -20,7 +20,7 @@
   <!-- Folha de estilos compartilhada -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <script>(function(){try{var t=localStorage.getItem('site_apresentacao_theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}}());</script>
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
@@ -100,23 +100,17 @@
     </section>
 
     <!-- ===================================================================
-         SEÇÃO 2: RESERVA PARA ÁUDIO (ACIMA DO VÍDEO)
-         Seção vazia estruturada com espaço reservado para inserção futura de áudio.
+         SEÇÃO 2: DEPOIMENTO DO DEMANDANTE EM ÁUDIO (ACIMA DO VÍDEO)
          =================================================================== -->
     <section class="section-block audio-placeholder-section" aria-labelledby="titulo-audio">
       <div class="container">
         <span class="section-eyebrow">Áudio</span>
-        <h2 id="titulo-audio" class="section-title">Espaço Reservado para Áudio</h2>
+        <h2 id="titulo-audio" class="section-title">Depoimento do demandante</h2>
+        <p class="section-subtitle" style="margin-inline: auto;">
+          Ouça o depoimento da Professora Márcia sobre a demanda e o impacto do projeto de extensão.
+        </p>
 
-        <div class="audio-placeholder-box" role="region" aria-label="Espaço reservado para arquivo de áudio">
-          <!--
-            INSTRUÇÃO PARA INSERIR O ÁUDIO FINAL:
-            Substitua o bloco .audio-placeholder-content abaixo pela tag <audio>:
-            <audio controls class="audio-player">
-              <source src="assets/audio-demanda.mp3" type="audio/mpeg" />
-              Seu navegador não suporta a reprodução de áudio.
-            </audio>
-          -->
+        <div class="audio-placeholder-box has-audio" role="region" aria-label="Player de áudio: Depoimento do demandante">
           <div class="audio-placeholder-content">
             <span class="audio-placeholder-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -126,8 +120,12 @@
                 <line x1="8" y1="23" x2="16" y2="23"></line>
               </svg>
             </span>
-            <strong>Reserva para áudio</strong>
-            <p>Seção reservada para inserção futura do áudio de apresentação da demanda.</p>
+            <strong>Depoimento do demandante</strong>
+            <audio controls preload="metadata" class="audio-player">
+              <source src="assets/depoimento-demandante.mp4" type="audio/mp4" />
+              Seu navegador não suporta a reprodução de áudio.
+              <a class="inline-link" href="assets/depoimento-demandante.mp4" download>Baixar áudio</a>.
+            </audio>
           </div>
         </div>
       </div>

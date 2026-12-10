@@ -1325,6 +1325,7 @@ h1, h2, h3, h4 {
 }
 
 .audio-placeholder-content {
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1356,9 +1357,16 @@ h1, h2, h3, h4 {
   max-width: 48ch;
 }
 
+.audio-placeholder-box.has-audio {
+  border-style: solid;
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+
 .audio-player {
   width: 100%;
   max-width: 560px;
+  margin-top: 0.6rem;
 }
 
 /* Barra de links rápidos (acoes.html) */
